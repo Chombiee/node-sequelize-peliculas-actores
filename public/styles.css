@@ -1,0 +1,142 @@
+/* RESET BÁSICO */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+/* ESTILO GENERAL */
+
+body{
+font-family: "Segoe UI", Arial, sans-serif;
+background: linear-gradient(135deg,#eef2f7,#dfe6f1);
+padding:40px;
+color:#333;
+}
+
+/* TITULO PRINCIPAL */
+
+h1{
+text-align:center;
+margin-bottom:40px;
+font-size:32px;
+color:#2c3e50;
+}
+
+/* GRID PRINCIPAL */
+
+.container{
+display:grid;
+grid-template-columns: repeat(auto-fit,minmax(280px,1fr));
+gap:30px;
+margin-bottom:40px;
+}
+
+/* TARJETAS */
+
+.card{
+background:white;
+padding:25px;
+border-radius:14px;
+box-shadow:0 10px 25px rgba(0,0,0,0.08);
+display:flex;
+flex-direction:column;
+gap:12px;
+transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.card:hover{
+transform:translateY(-4px);
+box-shadow:0 15px 35px rgba(0,0,0,0.12);
+}
+
+/* TITULOS DE TARJETA */
+
+.card h2{
+font-size:18px;
+color:#34495e;
+margin-bottom:5px;
+}
+
+/* INPUTS Y SELECT */
+
+input,select{
+padding:10px;
+border-radius:8px;
+border:1px solid #d0d7e2;
+font-size:14px;
+transition:border .2s ease, box-shadow .2s ease;
+}
+
+input:focus,select:focus{
+outline:none;
+border-color:#2c7be5;
+box-shadow:0 0 0 2px rgba(44,123,229,0.15);
+}
+
+/* BOTONES */
+
+button{
+margin-top:5px;
+padding:11px;
+border:none;
+border-radius:8px;
+background:#2c7be5;
+color:white;
+font-size:14px;
+font-weight:500;
+cursor:pointer;
+transition:background .2s ease, transform .1s ease;
+}
+
+button:hover{
+background:#1a68d1;
+}
+
+button:active{
+transform:scale(0.97);
+}
+
+/* LISTAS */
+
+.lista{
+min-height:260px;
+}
+
+ul{
+list-style:none;
+margin-top:10px;
+}
+
+li{
+padding:8px 0;
+border-bottom:1px solid #f0f2f5;
+font-size:14px;
+}
+
+/* TITULO DE ELEMENTO */
+
+li strong{
+color:#2c3e50;
+}
+
+/* SUBLISTAS */
+
+li ul{
+margin-top:6px;
+padding-left:15px;
+}
+
+li ul li{
+border:none;
+font-size:13px;
+color:#555;
+}
+
+/* SCROLL SI HAY MUCHOS DATOS */
+
+.lista{
+max-height:350px;
+overflow:auto;
+}

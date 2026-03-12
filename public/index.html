@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<title>Gestión de Películas y Actores</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<h1>Gestión de Películas y Actores</h1>
+
+<div class="container">
+
+<div class="card">
+
+<h2>Crear Película</h2>
+
+<input id="titulo" placeholder="Título">
+<input id="anio" placeholder="Año">
+
+<button onclick="crearPelicula()">Crear Película</button>
+
+</div>
+
+
+<div class="card">
+
+<h2>Crear Actor</h2>
+
+<input id="nombre" placeholder="Nombre">
+<input id="fecha" type="date">
+
+<button onclick="crearActor()">Crear Actor</button>
+
+</div>
+
+
+<div class="card">
+
+<h2>Asignar Actor a Película</h2>
+
+<label>Película</label>
+<select id="peliculaSelect"></select>
+
+<label>Actor</label>
+<select id="actorSelect"></select>
+
+<button onclick="asignarActor()">Asignar Actor</button>
+
+</div>
+
+</div>
+
+
+
+<div class="container">
+
+<div class="card lista">
+
+<h2>Películas</h2>
+<ul id="listaPeliculas"></ul>
+
+</div>
+
+
+<div class="card lista">
+
+<h2>Actores</h2>
+<ul id="listaActores"></ul>
+
+</div>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
